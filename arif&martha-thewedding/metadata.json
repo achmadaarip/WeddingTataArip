@@ -1,0 +1,6 @@
+{
+  "name": "Martha & Arif — The Wedding",
+  "description": "An elegant, highly-crafted, and responsive wedding invitation for Martha & Arif.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
